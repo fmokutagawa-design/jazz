@@ -26,7 +26,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 33,
-      "kept": 0
+      "kept": 33
     },
     {
       "venueId": "bluenote",
@@ -42,7 +42,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 26,
-      "kept": 0
+      "kept": 26
     },
     {
       "venueId": "cottonclub",
@@ -58,7 +58,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 26,
-      "kept": 0
+      "kept": 26
     },
     {
       "venueId": "kingsbar",
@@ -66,7 +66,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 24,
-      "kept": 0
+      "kept": 24
     },
     {
       "venueId": "kingsbar",
@@ -74,7 +74,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 24,
-      "kept": 0
+      "kept": 24
     },
     {
       "venueId": "swing",
@@ -90,7 +90,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 12,
-      "kept": 0
+      "kept": 12
     },
     {
       "venueId": "first",
@@ -105,8 +105,8 @@
       "month": "2027-01",
       "status": "ok",
       "reason": "取得済み",
-      "count": 10,
-      "kept": 0
+      "count": 12,
+      "kept": 10
     },
     {
       "venueId": "kanmachi63",
@@ -127,18 +127,18 @@
     {
       "venueId": "wonderwall",
       "month": "2026-12",
-      "status": "failed",
-      "reason": "取得失敗",
-      "count": 0,
+      "status": "ok",
+      "reason": "取得済み",
+      "count": 22,
       "kept": 22
     },
     {
       "venueId": "wonderwall",
       "month": "2027-01",
-      "status": "partial",
-      "reason": "一部取得",
+      "status": "ok",
+      "reason": "取得済み",
       "count": 26,
-      "kept": 0
+      "kept": 26
     },
     {
       "venueId": "barbarbar",
@@ -146,7 +146,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 25,
-      "kept": 0
+      "kept": 25
     },
     {
       "venueId": "barbarbar",
@@ -170,7 +170,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 30,
-      "kept": 0
+      "kept": 30
     },
     {
       "venueId": "billboard_tokyo",
@@ -186,7 +186,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 44,
-      "kept": 0
+      "kept": 44
     },
     {
       "venueId": "pitinn",
@@ -202,7 +202,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 31,
-      "kept": 0
+      "kept": 31
     },
     {
       "venueId": "jzbrat",
@@ -218,7 +218,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 16,
-      "kept": 0
+      "kept": 16
     },
     {
       "venueId": "alfie",
@@ -226,7 +226,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 26,
-      "kept": 27
+      "kept": 26
     },
     {
       "venueId": "alfie",
@@ -234,7 +234,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 25,
-      "kept": 0
+      "kept": 25
     },
     {
       "venueId": "naru",
@@ -250,7 +250,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 23,
-      "kept": 0
+      "kept": 23
     },
     {
       "venueId": "sometime",
@@ -1064,9 +1064,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21590/detail/dtl_ev-21590_1_1783935140.jpeg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21590&date=2026-12-05",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21590&date=2026-12-05",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21590&date=2026-12-05",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_tokyo",
@@ -1680,9 +1680,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21681/detail/dtl_ev-21681_1_1788834313.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21681&date=2026-12-08",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21681&date=2026-12-08",
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21681&date=2026-12-08",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "bluenote",
@@ -3697,7 +3697,12 @@
       "artist": "12.18(金) p.国府 弘子 アコースティックトリオ",
       "price": "￥7,000",
       "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/08/IMG_9805.jpeg",
-      "media": [],
+      "media": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=0vHRAcfC7Ok"
+        }
+      ],
       "source": "https://ginzaswing.jp/20261218-2/",
       "secondStart": "20:30"
     },
@@ -8040,7 +8045,7 @@
       "date": "2027-01-16",
       "open": "18:45",
       "start": "19:15",
-      "artist": "[jazz] \"2027 Alfie Live\" TAKUYA KURODA(tp)",
+      "artist": "[jazz] \"2027 Alfie Live\" KURODA TAKUYA 黒田卓也(tp)",
       "price": "￥8800",
       "image": null,
       "media": [],
@@ -8376,6 +8381,17 @@
       "image": null,
       "media": [],
       "source": "https://dolphy-jazzspot.com/live_schedule2027_1.html"
+    },
+    {
+      "venueId": "first",
+      "date": "2027-01-18",
+      "open": "18:30",
+      "start": "18:30",
+      "artist": "Yuta Okuno Quintet",
+      "price": "￥3,000",
+      "image": null,
+      "media": [],
+      "source": "https://naniaru.com/events/view/15489"
     },
     {
       "venueId": "jzbrat",
@@ -9916,6 +9932,17 @@
       "source": "https://dolphy-jazzspot.com/live_schedule2027_1.html"
     },
     {
+      "venueId": "first",
+      "date": "2027-01-27",
+      "open": "18:30",
+      "start": "18:30",
+      "artist": "田村博 Birthday Vocal Session 2.3ステージ Vocal 参加者に歌っていただきます。 Vocal 参加者、募集中！",
+      "price": "￥3,000",
+      "image": null,
+      "media": [],
+      "source": "https://naniaru.com/events/view/15490"
+    },
+    {
       "venueId": "jzbrat",
       "date": "2027-01-27",
       "open": "18:00",
@@ -10609,7 +10636,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-11-30T22:41:16.019Z",
+  "updatedAt": "2026-12-01T09:56:58.694Z",
   "venues": [
     {
       "area": "near",
