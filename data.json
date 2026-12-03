@@ -41,7 +41,7 @@
       "month": "2027-01",
       "status": "ok",
       "reason": "取得済み",
-      "count": 26,
+      "count": 28,
       "kept": 26
     },
     {
@@ -129,7 +129,7 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 20,
+      "count": 21,
       "kept": 20
     },
     {
@@ -217,7 +217,7 @@
       "month": "2027-01",
       "status": "ok",
       "reason": "取得済み",
-      "count": 16,
+      "count": 17,
       "kept": 16
     },
     {
@@ -1471,9 +1471,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21727/detail/dtl_ev-21727_1_1790735619.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-09",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-09",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-09",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "bluenote",
@@ -3709,7 +3709,7 @@
       "date": "2026-12-20",
       "open": "公式で確認",
       "start": "18:00",
-      "artist": "Music Party vol.39",
+      "artist": "Music Party vol.40",
       "price": "2900円",
       "image": "https://livebar.net/storage/shops/branding/1c87b51a-7de4-45a6-9659-39906e75161f_display.jpg",
       "media": [],
@@ -4795,6 +4795,22 @@
       "secondStart": "20:30"
     },
     {
+      "venueId": "wonderwall",
+      "date": "2026-12-25",
+      "open": "18:00",
+      "start": "19:00",
+      "artist": "&#8220;賽 Live at WonderWall Yokohama 2026&#8221;",
+      "price": "¥5,500",
+      "image": "https://wonderwall-yokohama.jp/wp/wp-content/uploads/2026/12/IMG_9525.jpeg",
+      "media": [],
+      "source": "https://wonderwall-yokohama.jp/schedule/%e8%b3%bd-live-at-wonderwall-yokohama-2026/",
+      "secondStart": "21:30",
+      "lineup": "TAIHEI(P) (Suchmos,賽) 佐瀬悠輔(tp) 岩見継吾(b) 松浦千昇(Ds)",
+      "reservationUrl": "https://tiget.net/events/543057",
+      "detailUrl": "https://wonderwall-yokohama.jp/schedule/%e8%b3%bd-live-at-wonderwall-yokohama-2026/",
+      "reservationStatus": "web"
+    },
+    {
       "venueId": "alfie",
       "date": "2026-12-26",
       "open": "18:45",
@@ -4845,9 +4861,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "billboard_yokohama",
@@ -5068,9 +5084,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_yokohama",
@@ -7911,6 +7927,21 @@
       "source": "https://dolphy-jazzspot.com/live_schedule2027_1.html"
     },
     {
+      "venueId": "jzbrat",
+      "date": "2027-01-17",
+      "open": "14:30",
+      "start": "15:30",
+      "secondStart": "18:00",
+      "artist": "あっ！ハッピーニューイヤーのシューク・フラッシュ！",
+      "price": "￥9,000",
+      "image": "http://jzbrat.heteml.net/liveinfo/assets_c/2026/12/6634374964674450fafe634f94e3ab534b2928ee-thumb-160xauto-14811.jpg",
+      "media": [],
+      "source": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270117",
+      "detailUrl": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270117",
+      "reservationUrl": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270117",
+      "reservationStatus": "web"
+    },
+    {
       "venueId": "kingsbar",
       "date": "2027-01-17",
       "open": "公式で確認",
@@ -8691,6 +8722,20 @@
       "reservationStatus": "web"
     },
     {
+      "venueId": "bluenote",
+      "date": "2027-01-22",
+      "open": "公式で確認",
+      "start": "公式で確認",
+      "artist": "BOBBY SPARKS II",
+      "price": "¥8,800",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4050.jpg",
+      "media": [],
+      "source": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4050",
+      "reservationUrl": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4050",
+      "detailUrl": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4050",
+      "reservationStatus": "web"
+    },
+    {
       "venueId": "cottonclub",
       "date": "2027-01-22",
       "open": "公式で確認",
@@ -8851,6 +8896,20 @@
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21831&date=2027-01-23",
       "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21831&date=2027-01-23",
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21831&date=2027-01-23",
+      "reservationStatus": "web"
+    },
+    {
+      "venueId": "bluenote",
+      "date": "2027-01-23",
+      "open": "公式で確認",
+      "start": "公式で確認",
+      "artist": "BOBBY SPARKS II",
+      "price": "¥8,800",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4050.jpg",
+      "media": [],
+      "source": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4050",
+      "reservationUrl": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4050",
+      "detailUrl": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4050",
       "reservationStatus": "web"
     },
     {
@@ -10070,7 +10129,7 @@
       "date": "2027-01-30",
       "open": "13:30",
       "start": "14:00",
-      "artist": "萌(vo/p)＆楠直孝(p)ラテンDUO バースデーライブ",
+      "artist": "萌(vo/p)＆楠直孝(p)ラテンDUO",
       "price": "3500円",
       "image": null,
       "media": [],
@@ -10293,7 +10352,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-02T16:48:15.227Z",
+  "updatedAt": "2026-12-03T11:41:09.581Z",
   "venues": [
     {
       "area": "near",
