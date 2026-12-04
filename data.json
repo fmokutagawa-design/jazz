@@ -17,8 +17,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 32,
-      "kept": 32
+      "count": 31,
+      "kept": 31
     },
     {
       "venueId": "dolphy",
@@ -33,8 +33,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 28,
-      "kept": 28
+      "count": 27,
+      "kept": 27
     },
     {
       "venueId": "bluenote",
@@ -49,8 +49,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 28,
-      "kept": 28
+      "count": 27,
+      "kept": 27
     },
     {
       "venueId": "cottonclub",
@@ -81,8 +81,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 26,
-      "kept": 26
+      "count": 25,
+      "kept": 25
     },
     {
       "venueId": "swing",
@@ -97,8 +97,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 15,
-      "kept": 15
+      "count": 14,
+      "kept": 14
     },
     {
       "venueId": "first",
@@ -113,7 +113,7 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 23,
+      "count": 22,
       "kept": 22
     },
     {
@@ -129,7 +129,7 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 21,
+      "count": 20,
       "kept": 20
     },
     {
@@ -145,8 +145,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 22,
-      "kept": 22
+      "count": 21,
+      "kept": 21
     },
     {
       "venueId": "barbarbar",
@@ -161,8 +161,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 48,
-      "kept": 48
+      "count": 46,
+      "kept": 46
     },
     {
       "venueId": "billboard_yokohama",
@@ -177,8 +177,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 44,
-      "kept": 44
+      "count": 42,
+      "kept": 42
     },
     {
       "venueId": "billboard_tokyo",
@@ -193,8 +193,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 28,
-      "kept": 28
+      "count": 27,
+      "kept": 27
     },
     {
       "venueId": "pitinn",
@@ -225,8 +225,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 24,
-      "kept": 24
+      "count": 23,
+      "kept": 23
     },
     {
       "venueId": "alfie",
@@ -241,8 +241,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 22,
-      "kept": 22
+      "count": 21,
+      "kept": 21
     },
     {
       "venueId": "naru",
@@ -286,209 +286,6 @@
     }
   ],
   "events": [
-    {
-      "venueId": "alfie",
-      "date": "2026-12-04",
-      "open": "18:45",
-      "start": "19:15",
-      "artist": "[jazz] 情家みえ(vo) 後藤浩二(pf) 楠井五月(b) 浜崎航(ts) guest 長月翠(vo)",
-      "price": "¥6600",
-      "image": "https://alfie.tokyo/liveReport/20261204.jpg",
-      "media": [],
-      "source": "https://alfie.tokyo/schedule/202612.html"
-    },
-    {
-      "venueId": "barbarbar",
-      "date": "2026-12-04",
-      "open": "18:30",
-      "start": "19:30",
-      "secondStart": "21:00",
-      "artist": "●Voice Me Bass T with そうる透",
-      "lineup": "vo:森林真知子 bs:石川タカ ds:そうる透",
-      "price": "公式で確認",
-      "image": "https://www.barbarbar.jp/calendar/uploads/10152a29cc2ba20a384a4178908c417d.jpg",
-      "media": [],
-      "source": "https://www.barbarbar.jp/calendar.php?year=2026&month=12",
-      "reservationUrl": "https://www.barbarbar.jp/schedule.html#sec7",
-      "detailUrl": "https://www.barbarbar.jp/calendar.php?year=2026&month=12",
-      "reservationStatus": "web"
-    },
-    {
-      "venueId": "billboard_tokyo",
-      "date": "2026-12-04",
-      "open": "16:30",
-      "start": "17:30",
-      "artist": "斉藤由貴 Xmas live 2026",
-      "price": "10,500円〜",
-      "image": "https://www.billboard-live.com/public/event_img/ev-21685/detail/dtl_ev-21685_1_1788922897.jpg",
-      "media": [],
-      "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21685&date=2026-12-04",
-      "reservationUrl": null,
-      "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21685&date=2026-12-04",
-      "reservationStatus": "check"
-    },
-    {
-      "venueId": "billboard_tokyo",
-      "date": "2026-12-04",
-      "open": "19:30",
-      "start": "20:30",
-      "artist": "斉藤由貴 Xmas live 2026",
-      "price": "10,500円〜",
-      "image": "https://www.billboard-live.com/public/event_img/ev-21685/detail/dtl_ev-21685_1_1788922897.jpg",
-      "media": [],
-      "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21685&date=2026-12-04",
-      "reservationUrl": null,
-      "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21685&date=2026-12-04",
-      "reservationStatus": "check"
-    },
-    {
-      "venueId": "billboard_yokohama",
-      "date": "2026-12-04",
-      "open": "16:30",
-      "start": "17:30",
-      "artist": "Do As Infinity Billboard Live Tour 2026",
-      "price": "9,800円〜",
-      "image": "https://www.billboard-live.com/public/event_img/ev-21677/detail/dtl_ev-21677_1_1788520089.jpg",
-      "media": [],
-      "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21677&date=2026-12-04",
-      "reservationUrl": null,
-      "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21677&date=2026-12-04",
-      "reservationStatus": "check"
-    },
-    {
-      "venueId": "billboard_yokohama",
-      "date": "2026-12-04",
-      "open": "19:30",
-      "start": "20:30",
-      "artist": "Do As Infinity Billboard Live Tour 2026",
-      "price": "9,800円〜",
-      "image": "https://www.billboard-live.com/public/event_img/ev-21677/detail/dtl_ev-21677_1_1788520089.jpg",
-      "media": [],
-      "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21677&date=2026-12-04",
-      "reservationUrl": null,
-      "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21677&date=2026-12-04",
-      "reservationStatus": "check"
-    },
-    {
-      "venueId": "bluenote",
-      "date": "2026-12-04",
-      "open": "公式で確認",
-      "start": "公式で確認",
-      "artist": "SOIL&\"PIMP\"SESSIONS YEAR-END SPECIAL LIVE 2026 IN TOKYO「SO il WHAT」",
-      "price": "¥8,000",
-      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4015.jpg",
-      "media": [],
-      "source": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4015",
-      "reservationUrl": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4015",
-      "detailUrl": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4015",
-      "reservationStatus": "web"
-    },
-    {
-      "venueId": "cottonclub",
-      "date": "2026-12-04",
-      "open": "公式で確認",
-      "start": "公式で確認",
-      "artist": "Music and Bullet &#8545;",
-      "price": "¥12,000",
-      "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5759.jpg",
-      "media": [],
-      "source": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5759",
-      "reservationUrl": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5759",
-      "detailUrl": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5759",
-      "reservationStatus": "web"
-    },
-    {
-      "venueId": "dolphy",
-      "date": "2026-12-04",
-      "open": "18:30",
-      "start": "19:30",
-      "artist": "市川莉子(vo)+鈴木瑤子(p)TRIO 小美濃悠太(b)北沢大樹(ds)",
-      "price": "4000円",
-      "image": "https://dolphy-jazzspot.com/musician/d_ichikawa_riko.jpg",
-      "media": [],
-      "source": "https://dolphy-jazzspot.com/live_schedule.html"
-    },
-    {
-      "venueId": "first",
-      "date": "2026-12-04",
-      "open": "18:30",
-      "start": "18:30",
-      "artist": "灯音 (とうおん)",
-      "price": "￥1,500",
-      "image": null,
-      "media": [],
-      "source": "https://naniaru.com/events/view/15272"
-    },
-    {
-      "venueId": "kanmachi63",
-      "date": "2026-12-04",
-      "open": "19:00",
-      "start": "19:30",
-      "artist": "tb.etc青木タイセイ pf.リンヘイテツ as.塙正貴",
-      "price": "3,300円",
-      "image": null,
-      "media": [],
-      "source": "http://kanmachi63.blog.fc2.com/"
-    },
-    {
-      "venueId": "naru",
-      "date": "2026-12-04",
-      "open": "18:00",
-      "start": "19:00",
-      "secondStart": "20:30",
-      "artist": "田中菜緒子 p 若井俊也 b 吉良創太 ds",
-      "price": "公式で確認",
-      "image": "assets/naru/tanaka.jpg",
-      "media": [],
-      "source": "http://ocha-naru.com/schedule/",
-      "detailUrl": "http://ocha-naru.com/schedule/",
-      "reservationUrl": "http://ocha-naru.com/reservation/",
-      "reservationStatus": "web"
-    },
-    {
-      "venueId": "pitinn",
-      "date": "2026-12-04",
-      "open": "19:00",
-      "start": "19:30",
-      "artist": "如意ン棒",
-      "lineup": "纐纈之雅代(Sax,Vo,G)潮田雄一(G)落合康介(B,馬頭琴)宮坂遼太郎(Per,Ds)",
-      "price": "￥4,400",
-      "image": "https://pit-inn.com/pit-inn/wp-content/uploads/2026/10/1204kouketu.jpg",
-      "media": [],
-      "source": "https://pit-inn.com/artist_live_info/261204nyoinbow/",
-      "detailUrl": "https://pit-inn.com/artist_live_info/261204nyoinbow/",
-      "reservationUrl": null,
-      "reservationStatus": "check"
-    },
-    {
-      "venueId": "swing",
-      "date": "2026-12-04",
-      "open": "18:00",
-      "start": "19:00",
-      "artist": "12.4(金) vib.松山 夏子",
-      "price": "￥4,500",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/07/IMG_8500.jpeg",
-      "media": [],
-      "source": "https://ginzaswing.jp/20261204-2/",
-      "secondStart": "20:30"
-    },
-    {
-      "venueId": "wonderwall",
-      "date": "2026-12-04",
-      "open": "18:00",
-      "start": "19:00",
-      "artist": "Shiho 2026 End of year special!!!",
-      "price": "¥7,700",
-      "image": "https://wonderwall-yokohama.jp/wp/wp-content/uploads/2026/09/specials.png",
-      "media": [],
-      "source": "https://wonderwall-yokohama.jp/schedule/shiho-2026-end-of-year-special/",
-      "secondStart": "20:10",
-      "lineup": "Shiho(vo) 柴田敏孝(P) 鳥越啓介(b) 山内陽一朗(ds)",
-      "note": "※本公演は満席となっております ※キャンセル待ちをご希望の方はHP内の貸切・採用などお問い合わせ→キャンセル待ち受付を選んでご入力ください ※キャンセルの際は必ずご一報いただきますようお願いします。当日キャンセルの場合はキャンセル料をいただく場合がございます。",
-      "reservationUrl": "https://www.facebook.com/sharer/sharer.php?u=https://wonderwall-yokohama.jp/schedule/shiho-2026-end-of-year-special/&amp;src=sdkpreparse",
-      "detailUrl": "https://wonderwall-yokohama.jp/schedule/shiho-2026-end-of-year-special/",
-      "reservationStatus": "web"
-    },
     {
       "venueId": "alfie",
       "date": "2026-12-05",
@@ -4895,9 +4692,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_tokyo",
@@ -10177,7 +9974,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-04T10:40:22.537Z",
+  "updatedAt": "2026-12-04T18:03:49.383Z",
   "venues": [
     {
       "area": "near",
