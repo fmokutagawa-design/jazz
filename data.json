@@ -119,9 +119,9 @@
     {
       "venueId": "kanmachi63",
       "month": "2027-01",
-      "status": "empty",
-      "reason": "取得結果0件・公式有無未確認",
-      "count": 0,
+      "status": "ok",
+      "reason": "取得済み",
+      "count": 17,
       "kept": 0
     },
     {
@@ -5846,6 +5846,17 @@
       "reservationStatus": "web"
     },
     {
+      "venueId": "kanmachi63",
+      "date": "2027-01-07",
+      "open": "19:00",
+      "start": "19:30",
+      "artist": "ts.ss.かみむら泰一 b.落合康介 ds.藤原信雄",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
+    },
+    {
       "venueId": "kingsbar",
       "date": "2027-01-07",
       "open": "公式で確認",
@@ -5989,6 +6000,17 @@
       "detailUrl": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270108",
       "reservationUrl": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270108",
       "reservationStatus": "web"
+    },
+    {
+      "venueId": "kanmachi63",
+      "date": "2027-01-08",
+      "open": "19:00",
+      "start": "19:30",
+      "artist": "未定",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
     },
     {
       "venueId": "pitinn",
@@ -6164,6 +6186,17 @@
       "reservationStatus": "web"
     },
     {
+      "venueId": "kanmachi63",
+      "date": "2027-01-09",
+      "open": "14:30",
+      "start": "15:00",
+      "artist": "harmo.田中光栄 ag.閑喜弦介",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
+    },
+    {
       "venueId": "kingsbar",
       "date": "2027-01-09",
       "open": "公式で確認",
@@ -6308,6 +6341,17 @@
       "image": null,
       "media": [],
       "source": "https://naniaru.com/events/view/15392"
+    },
+    {
+      "venueId": "kanmachi63",
+      "date": "2027-01-10",
+      "open": "14:30",
+      "start": "15:00",
+      "artist": "pf.小太刀のばら b.西嶋徹 ds.杉山貢",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
     },
     {
       "venueId": "kingsbar",
@@ -6494,6 +6538,17 @@
       "image": null,
       "media": [],
       "source": "https://naniaru.com/events/view/15431"
+    },
+    {
+      "venueId": "kanmachi63",
+      "date": "2027-01-11",
+      "open": "14:30",
+      "start": "15:00",
+      "artist": "fl.酒井麻生代 pf.栗田妙子",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
     },
     {
       "venueId": "kingsbar",
@@ -6736,9 +6791,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21787/detail/dtl_ev-21787_1_1793156026.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21787&date=2027-01-13",
-      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21787&date=2027-01-13",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21787&date=2027-01-13",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "bluenote",
@@ -6914,6 +6969,17 @@
       "source": "https://dolphy-jazzspot.com/live_schedule2027_1.html"
     },
     {
+      "venueId": "kanmachi63",
+      "date": "2027-01-14",
+      "open": "19:00",
+      "start": "19:30",
+      "artist": "ts.etc竹内直 ag. 閑喜弦介",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
+    },
+    {
       "venueId": "kingsbar",
       "date": "2027-01-14",
       "open": "公式で確認",
@@ -7087,6 +7153,17 @@
       "reservationStatus": "web"
     },
     {
+      "venueId": "kanmachi63",
+      "date": "2027-01-15",
+      "open": "19:00",
+      "start": "19:30",
+      "artist": "vo.清水翠 gt.馬場孝喜",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
+    },
+    {
       "venueId": "kingsbar",
       "date": "2027-01-15",
       "open": "公式で確認",
@@ -7216,6 +7293,17 @@
       "image": null,
       "media": [],
       "source": "https://dolphy-jazzspot.com/live_schedule2027_1.html"
+    },
+    {
+      "venueId": "kanmachi63",
+      "date": "2027-01-16",
+      "open": "14:30",
+      "start": "15:00",
+      "artist": "pf.西山瞳 b.落合康介",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
     },
     {
       "venueId": "kingsbar",
@@ -7377,6 +7465,17 @@
       "detailUrl": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270117",
       "reservationUrl": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270117",
       "reservationStatus": "web"
+    },
+    {
+      "venueId": "kanmachi63",
+      "date": "2027-01-17",
+      "open": "14:30",
+      "start": "15:00",
+      "artist": "“FLAT” gt.effect市野元彦 pf.synth.望月慎一郎",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
     },
     {
       "venueId": "kingsbar",
@@ -8212,6 +8311,17 @@
       "reservationStatus": "web"
     },
     {
+      "venueId": "kanmachi63",
+      "date": "2027-01-22",
+      "open": "19:00",
+      "start": "19:30",
+      "artist": "gt.福冨博 tb.etc青木タイセイ b.西嶋徹",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
+    },
+    {
       "venueId": "kingsbar",
       "date": "2027-01-22",
       "open": "公式で確認",
@@ -8399,6 +8509,17 @@
       "detailUrl": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270123",
       "reservationUrl": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270123",
       "reservationStatus": "web"
+    },
+    {
+      "venueId": "kanmachi63",
+      "date": "2027-01-23",
+      "open": "14:30",
+      "start": "15:00",
+      "artist": "未定",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
     },
     {
       "venueId": "kingsbar",
@@ -8599,6 +8720,17 @@
       "source": "https://naniaru.com/events/view/15396"
     },
     {
+      "venueId": "kanmachi63",
+      "date": "2027-01-24",
+      "open": "14:30",
+      "start": "15:00",
+      "artist": "gt.馬場孝喜 pf.布施音人",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
+    },
+    {
       "venueId": "kingsbar",
       "date": "2027-01-24",
       "open": "公式で確認",
@@ -8765,6 +8897,17 @@
       "reservationStatus": "web"
     },
     {
+      "venueId": "kanmachi63",
+      "date": "2027-01-25",
+      "open": "19:00",
+      "start": "19:30",
+      "artist": "gt.馬場孝喜 b.大塚恵 ds.塚岡陽太",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
+    },
+    {
       "venueId": "naru",
       "date": "2027-01-25",
       "open": "18:00",
@@ -8920,6 +9063,17 @@
       "reservationUrl": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5783",
       "detailUrl": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5783",
       "reservationStatus": "web"
+    },
+    {
+      "venueId": "kanmachi63",
+      "date": "2027-01-26",
+      "open": "19:00",
+      "start": "19:30",
+      "artist": "pf.布施音人 未定",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
     },
     {
       "venueId": "kingsbar",
@@ -9254,6 +9408,17 @@
       "image": null,
       "media": [],
       "source": "https://naniaru.com/events/view/15397"
+    },
+    {
+      "venueId": "kanmachi63",
+      "date": "2027-01-28",
+      "open": "19:00",
+      "start": "19:30",
+      "artist": "ts.竹内直 pf.鈴木瑤子",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
     },
     {
       "venueId": "kingsbar",
@@ -9599,6 +9764,17 @@
       "reservationStatus": "web"
     },
     {
+      "venueId": "kanmachi63",
+      "date": "2027-01-30",
+      "open": "14:30",
+      "start": "15:00",
+      "artist": "90分1セット “DARK MATTER” sax.ellectromics橋爪亮督 pf.synth.望月慎一郎 tp.effect石川広行",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
+    },
+    {
       "venueId": "kingsbar",
       "date": "2027-01-30",
       "open": "15:00",
@@ -9757,6 +9933,17 @@
       "reservationStatus": "web"
     },
     {
+      "venueId": "kanmachi63",
+      "date": "2027-01-31",
+      "open": "14:30",
+      "start": "15:00",
+      "artist": "ts.ss.山口真文 gt.東海林由孝 b.小牧良平 ds.山崎隼",
+      "price": "3,300円",
+      "image": null,
+      "media": [],
+      "source": "http://kanmachi63.blog.fc2.com/"
+    },
+    {
       "venueId": "pitinn",
       "date": "2027-01-31",
       "open": "19:00",
@@ -9789,7 +9976,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-05T18:05:05.955Z",
+  "updatedAt": "2026-12-06T02:20:17.995Z",
   "venues": [
     {
       "area": "near",
