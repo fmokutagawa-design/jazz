@@ -90,7 +90,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 15,
-      "kept": 13
+      "kept": 15
     },
     {
       "venueId": "first",
@@ -501,9 +501,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21681/detail/dtl_ev-21681_1_1788834313.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21681&date=2026-12-08",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21681&date=2026-12-08",
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21681&date=2026-12-08",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "bluenote",
@@ -7252,7 +7252,7 @@
       "date": "2027-01-17",
       "open": "17:30",
       "start": "18:00",
-      "artist": "第九回 三奈の衆音楽祭 Saori＆traveling 名取砂織(vo)名取俊彦(pf,gt)ジャッキー小関(gt)長沼孝宗(eb)加藤達也(ds)他",
+      "artist": "第九回 三奈の衆音楽祭 1.京浜パラダイス 濱野ジェシー(vo) 2.Saori＆traveling 名取砂織(vo) 3.JADE CLEARWATER SURVIVA 清水翠(vo) 4.Bull松原トリオ Bull松原(vo) 5.キャロル山崎＆皆川トオルカルテット キャロル山崎(vo)",
       "price": "1000円",
       "image": null,
       "media": [],
@@ -9783,7 +9783,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-06T17:57:48.532Z",
+  "updatedAt": "2026-12-07T02:32:00.428Z",
   "venues": [
     {
       "area": "near",
