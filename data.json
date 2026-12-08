@@ -17,7 +17,7 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 27,
+      "count": 28,
       "kept": 27
     },
     {
@@ -90,7 +90,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 16,
-      "kept": 15
+      "kept": 16
     },
     {
       "venueId": "first",
@@ -122,7 +122,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 18,
-      "kept": 17
+      "kept": 18
     },
     {
       "venueId": "wonderwall",
@@ -217,7 +217,7 @@
       "month": "2027-01",
       "status": "ok",
       "reason": "取得済み",
-      "count": 17,
+      "count": 18,
       "kept": 17
     },
     {
@@ -323,9 +323,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21727/detail/dtl_ev-21727_1_1790735619.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-08",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-08",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-08",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_tokyo",
@@ -351,9 +351,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21681/detail/dtl_ev-21681_1_1788834313.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21681&date=2026-12-08",
-      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21681&date=2026-12-08",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21681&date=2026-12-08",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_yokohama",
@@ -3576,6 +3576,17 @@
       "reservationStatus": "web"
     },
     {
+      "venueId": "dolphy",
+      "date": "2026-12-24",
+      "open": "18:30",
+      "start": "19:30",
+      "artist": "クリスマス・イブ・ナイト 上杉亜希子(vo) TRIO 佐藤允彦(p) 加藤真一(b)",
+      "price": "4500円",
+      "image": "https://dolphy-jazzspot.com/musician/d_uesugi_sato_kato.jpg",
+      "media": [],
+      "source": "https://dolphy-jazzspot.com/live_schedule.html"
+    },
+    {
       "venueId": "jzbrat",
       "date": "2026-12-24",
       "open": "18:00",
@@ -4659,7 +4670,7 @@
       "date": "2026-12-29",
       "open": "18:30",
       "start": "19:30",
-      "artist": "板橋文夫(p) ジャズオーケストラ 年越しライブ 吉田隆一(bs) 後藤篤(tb)高岡大祐(tube) 太田惠資(vln) 瀬尾高志(b) 外山明(ds)",
+      "artist": "板橋文夫(p) ジャズオーケストラ 年越しライブ 吉田隆一(bs) 纐纈之雅代(as)後藤篤(tb)高岡大祐(tube) 太田惠資(vln) 瀬尾高志(b) 外山明(ds)",
       "price": "5000円",
       "image": "https://dolphy-jazzspot.com/musician/d_itabashi_fumio_s2016.jpg",
       "media": [],
@@ -5945,9 +5956,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21747/detail/dtl_ev-21747_1_1792030131.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21747&date=2027-01-10",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21747&date=2027-01-10",
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21747&date=2027-01-10",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "billboard_tokyo",
@@ -7598,8 +7609,8 @@
       "date": "2027-01-20",
       "open": "18:30",
       "start": "19:30",
-      "artist": "古野光昭(b) カルテット",
-      "price": "公式で確認",
+      "artist": "古野光昭(b) スペシャルカルテット 加納奈実(as)永武幹子(p)塚田陽太(ds)",
+      "price": "4500円",
       "image": null,
       "media": [],
       "source": "https://dolphy-jazzspot.com/live_schedule2027_1.html"
@@ -7803,6 +7814,20 @@
       "image": null,
       "media": [],
       "source": "https://naniaru.com/events/view/15394"
+    },
+    {
+      "venueId": "jzbrat",
+      "date": "2027-01-21",
+      "open": "18:00",
+      "start": "19:00",
+      "artist": "永田ジョージ Birthday Live Special \"East Meets West\" featuring Jimmie Herrod & Joelle",
+      "price": "￥5,800",
+      "image": "http://jzbrat.heteml.net/liveinfo/assets_c/2026/11/3acd4474-55d4-42ad-82c9-64a87fcf4729-thumb-160xauto-14804.png",
+      "media": [],
+      "source": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270121",
+      "detailUrl": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270121",
+      "reservationUrl": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270121",
+      "reservationStatus": "web"
     },
     {
       "venueId": "kingsbar",
@@ -9357,12 +9382,13 @@
       "start": "19:00",
       "artist": "CalmFlames feat.MasahikoKitahara",
       "price": "¥7,700",
-      "image": "https://wonderwall-yokohama.jp/wp/wp-content/uploads/2026/10/0-1792246155592.jpg",
+      "image": "https://wonderwall-yokohama.jp/wp/wp-content/uploads/2026/10/calmflamesfeat.png",
       "media": [],
       "source": "https://wonderwall-yokohama.jp/schedule/calmflames-feat-masahikokitahara/",
       "secondStart": "20:10",
       "lineup": "秋田ゴールドマン(b) 武本和大(p) 山近拓音(ds) RIO(b,sax) 北原雅彦(tb)",
-      "reservationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdfVq-E_DRHqxkQYgTwR9xN6i99W9kBQ0tdxOmR9C6BIPyZ2g/viewform?usp=pp_url&entry.1675391905=1/29(%E9%87%91)CalmFlames+feat.MasahikoKitahara",
+      "note": "※本公演は満席となっております ※キャンセル待ちをご希望の方はHP内の貸切・採用などお問い合わせ→キャンセル待ち受付を選んでご入力ください ※キャンセルの際は必ずご一報いただきますようお願いします。当日キャンセルの場合はキャンセル料をいただく場合がございます。",
+      "reservationUrl": "https://www.facebook.com/sharer/sharer.php?u=https://wonderwall-yokohama.jp/schedule/calmflames-feat-masahikokitahara/&amp;src=sdkpreparse",
       "detailUrl": "https://wonderwall-yokohama.jp/schedule/calmflames-feat-masahikokitahara/",
       "reservationStatus": "web"
     },
@@ -9669,7 +9695,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-07T22:58:03.661Z",
+  "updatedAt": "2026-12-08T07:07:36.323Z",
   "venues": [
     {
       "area": "near",
