@@ -122,7 +122,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 19,
-      "kept": 18
+      "kept": 19
     },
     {
       "venueId": "wonderwall",
@@ -2491,9 +2491,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21762/detail/dtl_ev-21762_1_1792398147.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21762&date=2026-12-20",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21762&date=2026-12-20",
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21762&date=2026-12-20",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "billboard_yokohama",
@@ -2883,9 +2883,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/detail/dtl_ev-21657_1_1788219976.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-22",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-22",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-22",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_tokyo",
@@ -3533,9 +3533,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21857/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21857&date=2026-12-25",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21857&date=2026-12-25",
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21857&date=2026-12-25",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "billboard_tokyo",
@@ -3547,9 +3547,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21857/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21857&date=2026-12-25",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21857&date=2026-12-25",
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21857&date=2026-12-25",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "billboard_yokohama",
@@ -5777,9 +5777,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21747/detail/dtl_ev-21747_1_1792030131.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21747&date=2027-01-10",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21747&date=2027-01-10",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21747&date=2027-01-10",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_tokyo",
@@ -6792,7 +6792,7 @@
       "open": "18:30",
       "start": "19:30",
       "artist": "鬼怒無月(g) TRIO 西嶋徹(b) ヤヒロトモヒロ(perc)",
-      "price": "4000円",
+      "price": "4500円",
       "image": null,
       "media": [],
       "source": "https://dolphy-jazzspot.com/live_schedule2027_1.html"
@@ -9029,7 +9029,7 @@
       "start": "19:00",
       "artist": "つづらのあつしBirthdayLive",
       "price": "¥5,500",
-      "image": "https://wonderwall-yokohama.jp/wp/wp-content/uploads/2021/06/71-PENDULUM-tsuzurano.jpg",
+      "image": "https://wonderwall-yokohama.jp/wp/wp-content/uploads/2026/12/att.yEs4s41pOrs-CL6AVwPyiSgoahJvPUNUPBTeZ13a9yY.jpeg",
       "media": [],
       "source": "https://wonderwall-yokohama.jp/schedule/%e3%81%a4%e3%81%a5%e3%82%89%e3%81%ae%e3%81%82%e3%81%a4%e3%81%97birthdaylive-3/",
       "secondStart": "20:10",
@@ -9527,7 +9527,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-08T21:26:35.288Z",
+  "updatedAt": "2026-12-09T05:42:15.068Z",
   "venues": [
     {
       "area": "near",
