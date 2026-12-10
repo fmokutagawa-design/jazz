@@ -106,7 +106,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 13,
-      "kept": 12
+      "kept": 13
     },
     {
       "venueId": "kanmachi63",
@@ -217,7 +217,7 @@
       "month": "2027-01",
       "status": "ok",
       "reason": "取得済み",
-      "count": 18,
+      "count": 19,
       "kept": 18
     },
     {
@@ -337,9 +337,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21725/detail/dtl_ev-21725_1_1790920389.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21725&date=2026-12-10",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21725&date=2026-12-10",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21725&date=2026-12-10",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "bluenote",
@@ -5077,6 +5077,20 @@
       "source": "https://dolphy-jazzspot.com/live_schedule2027_1.html"
     },
     {
+      "venueId": "jzbrat",
+      "date": "2027-01-06",
+      "open": "18:00",
+      "start": "19:00",
+      "artist": "ニューイヤーレイトセッション'27",
+      "price": "￥7,500",
+      "image": "http://jzbrat.heteml.net/liveinfo/assets_c/2026/12/v15p5U5Q-thumb-160xauto-14836.jpeg",
+      "media": [],
+      "source": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270106",
+      "detailUrl": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270106",
+      "reservationUrl": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270106",
+      "reservationStatus": "web"
+    },
+    {
       "venueId": "naru",
       "date": "2027-01-06",
       "open": "18:00",
@@ -5500,7 +5514,7 @@
       "date": "2027-01-09",
       "open": "18:30",
       "start": "19:30",
-      "artist": "Bj&oslash;rnVidarSolli Quartet Bj&oslash;rnVidarSolli (g)魚返明未(p)AndreasSolheim(b)柵木雄斗(ds)",
+      "artist": "BV Solly Quartet BV Solly(g)魚返明未(p)Andy Solheim(b)柵木雄斗(ds)",
       "price": "4000円",
       "image": null,
       "media": [],
@@ -6803,7 +6817,7 @@
       "open": "17:30",
       "start": "18:00",
       "artist": "第九回 三奈の衆音楽祭 1.京浜パラダイス 濱野ジェシー(vo) 2.Saori＆traveling 名取砂織(vo) 3.JADE CLEARWATER SURVIVA 清水翠(vo) 4.Bull松原トリオ Bull松原(vo) 5.キャロル山崎＆皆川トオルカルテット キャロル山崎(vo)",
-      "price": "1000円",
+      "price": "2000円",
       "image": null,
       "media": [],
       "source": "https://dolphy-jazzspot.com/live_schedule2027_1.html"
@@ -9381,7 +9395,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-10T00:09:36.159Z",
+  "updatedAt": "2026-12-10T09:33:01.337Z",
   "venues": [
     {
       "area": "near",
