@@ -111,18 +111,18 @@
     {
       "venueId": "kanmachi63",
       "month": "2026-12",
-      "status": "ok",
-      "reason": "取得済み",
-      "count": 19,
+      "status": "failed",
+      "reason": "取得失敗",
+      "count": 0,
       "kept": 19
     },
     {
       "venueId": "kanmachi63",
       "month": "2027-01",
-      "status": "ok",
-      "reason": "取得済み",
-      "count": 21,
-      "kept": 19
+      "status": "failed",
+      "reason": "取得失敗",
+      "count": 0,
+      "kept": 21
     },
     {
       "venueId": "wonderwall",
@@ -323,9 +323,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21682/detail/dtl_ev-21682_1_1788834069.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21682&date=2026-12-11",
-      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21682&date=2026-12-11",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21682&date=2026-12-11",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_yokohama",
@@ -337,9 +337,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21682/detail/dtl_ev-21682_1_1788834069.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21682&date=2026-12-11",
-      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21682&date=2026-12-11",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21682&date=2026-12-11",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "bluenote",
@@ -2333,7 +2333,7 @@
         }
       ],
       "source": "https://ginzaswing.jp/20261220-2/",
-      "secondStart": "20:30"
+      "secondStart": "19:30"
     },
     {
       "venueId": "alfie",
@@ -6256,9 +6256,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21712/detail/dtl_ev-21712_1_1790302316.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21712&date=2027-01-15",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21712&date=2027-01-15",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21712&date=2027-01-15",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_yokohama",
@@ -9246,7 +9246,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-11T02:41:55.488Z",
+  "updatedAt": "2026-12-11T10:56:02.004Z",
   "venues": [
     {
       "area": "near",
