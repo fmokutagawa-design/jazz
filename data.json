@@ -323,9 +323,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21610/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-12",
-      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-12",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-12",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_yokohama",
@@ -337,9 +337,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21610/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-12",
-      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-12",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-12",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "bluenote",
@@ -1934,8 +1934,8 @@
     {
       "venueId": "swing",
       "date": "2026-12-19",
-      "open": "18:00",
-      "start": "19:00",
+      "open": "17:00",
+      "start": "18:00",
       "artist": "12.19(土) vo.鶴丸 はるか",
       "price": "6,500円",
       "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/08/%E8%A1%A8%E7%B4%99261219%E9%B6%B4%E4%B8%B8.jpg",
@@ -1946,7 +1946,7 @@
         }
       ],
       "source": "https://ginzaswing.jp/20261219-2/",
-      "secondStart": "20:30"
+      "secondStart": "19:30"
     },
     {
       "venueId": "alfie",
@@ -3523,9 +3523,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21597/detail/dtl_ev-21595_1_1784244837.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21597&date=2026-12-27",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21597&date=2026-12-27",
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21597&date=2026-12-27",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "bluenote",
@@ -8785,9 +8785,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21833/detail/dtl_ev-21833_1_1794554355.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21833&date=2027-01-30",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21833&date=2027-01-30",
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21833&date=2027-01-30",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "billboard_tokyo",
@@ -8799,9 +8799,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21833/detail/dtl_ev-21833_1_1794554355.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21833&date=2027-01-30",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21833&date=2027-01-30",
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21833&date=2027-01-30",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "bluenote",
@@ -9067,7 +9067,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-12T02:33:10.236Z",
+  "updatedAt": "2026-12-12T11:03:26.343Z",
   "venues": [
     {
       "area": "near",
