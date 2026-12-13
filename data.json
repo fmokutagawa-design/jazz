@@ -114,7 +114,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 15,
-      "kept": 17
+      "kept": 15
     },
     {
       "venueId": "kanmachi63",
@@ -340,9 +340,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21610/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-13",
-      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-13",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-13",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_yokohama",
@@ -354,9 +354,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21610/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-13",
-      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-13",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21610&date=2026-12-13",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "bluenote",
@@ -3250,9 +3250,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_tokyo",
@@ -5545,9 +5545,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21787/detail/dtl_ev-21787_1_1793156026.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21787&date=2027-01-13",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21787&date=2027-01-13",
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21787&date=2027-01-13",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "billboard_yokohama",
@@ -5559,9 +5559,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21787/detail/dtl_ev-21787_1_1793156026.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21787&date=2027-01-13",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21787&date=2027-01-13",
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21787&date=2027-01-13",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "bluenote",
@@ -8093,7 +8093,7 @@
       "start": "19:00",
       "artist": "SHAH -和魂洋奏- SHAH Splen&rsquo;did night Vol.31",
       "price": "￥5,000",
-      "image": "http://jzbrat.heteml.net/liveinfo/assets_c/2026/10/6c9a6e8a1f4612ce4317f88d08f8c5c19dd96df4-thumb-160xauto-14748.jpg",
+      "image": "http://jzbrat.heteml.net/liveinfo/assets_c/2026/12/644210035421086265-thumb-160xauto-14844.jpg",
       "media": [],
       "source": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270127",
       "detailUrl": "https://www.jzbrat.com/liveinfo/2027/01/index.html#20270127",
@@ -8825,7 +8825,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-13T01:15:02.942Z",
+  "updatedAt": "2026-12-13T09:07:44.766Z",
   "venues": [
     {
       "area": "near",
