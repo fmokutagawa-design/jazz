@@ -111,17 +111,17 @@
     {
       "venueId": "kanmachi63",
       "month": "2026-12",
-      "status": "failed",
-      "reason": "取得失敗",
-      "count": 0,
+      "status": "ok",
+      "reason": "取得済み",
+      "count": 14,
       "kept": 14
     },
     {
       "venueId": "kanmachi63",
       "month": "2027-01",
-      "status": "failed",
-      "reason": "取得失敗",
-      "count": 0,
+      "status": "ok",
+      "reason": "取得済み",
+      "count": 21,
       "kept": 21
     },
     {
@@ -170,7 +170,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 32,
-      "kept": 30
+      "kept": 32
     },
     {
       "venueId": "billboard_tokyo",
@@ -307,9 +307,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21688/detail/dtl_ev-21688_1_1789008560.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21688&date=2026-12-14",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21688&date=2026-12-14",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21688&date=2026-12-14",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_tokyo",
@@ -321,9 +321,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21688/detail/dtl_ev-21688_1_1789008560.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21688&date=2026-12-14",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21688&date=2026-12-14",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21688&date=2026-12-14",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_yokohama",
@@ -335,9 +335,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21661/detail/dtl_ev-21661_1_1787556030.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21661&date=2026-12-14",
-      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21661&date=2026-12-14",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21661&date=2026-12-14",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_yokohama",
@@ -349,9 +349,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21661/detail/dtl_ev-21661_1_1787556030.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21661&date=2026-12-14",
-      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21661&date=2026-12-14",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21661&date=2026-12-14",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "bluenote",
@@ -878,14 +878,15 @@
       "start": "19:00",
       "artist": "FourVoices ChristmasNight",
       "price": "¥6,600",
-      "image": "https://wonderwall-yokohama.jp/wp/wp-content/uploads/2026/09/0-1788360729031.jpg",
+      "image": "https://wonderwall-yokohama.jp/wp/wp-content/uploads/2026/09/202612@m.jpg",
       "media": [],
       "source": "https://wonderwall-yokohama.jp/schedule/fourvoices-christmasnight/",
       "secondStart": "20:10",
       "lineup": "池本茂貴(tb) 武本和大(p) Ema(Vo) KOTETSU(vo)",
-      "reservationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSddeF5wGTcdgTba88jsEnpbP8ymcUmGhzRVtFIUqd0MncgE4A/viewform?usp=pp_url&entry.1675391905=12/16(%E6%B0%B4)FourVoices+ChristmasNight",
+      "note": "※本公演は満席となっております ※キャンセルの際は必ずご一報いただきますようお願いします。当日キャンセルの場合はキャンセル料をいただく場合がございます。",
+      "reservationUrl": null,
       "detailUrl": "https://wonderwall-yokohama.jp/schedule/fourvoices-christmasnight/",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "alfie",
@@ -1776,9 +1777,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/detail/dtl_ev-21657_1_1788219976.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-21",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-21",
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-21",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "billboard_tokyo",
@@ -2841,9 +2842,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "billboard_tokyo",
@@ -3064,9 +3065,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "billboard_tokyo",
@@ -3078,9 +3079,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "billboard_yokohama",
@@ -8667,7 +8668,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-14T01:00:15.309Z",
+  "updatedAt": "2026-12-14T09:31:18.389Z",
   "venues": [
     {
       "area": "near",
