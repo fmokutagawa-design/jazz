@@ -26,7 +26,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 34,
-      "kept": 33
+      "kept": 34
     },
     {
       "venueId": "bluenote",
@@ -7895,7 +7895,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-17T15:51:58.172Z",
+  "updatedAt": "2026-12-18T00:31:52.316Z",
   "venues": [
     {
       "area": "near",
