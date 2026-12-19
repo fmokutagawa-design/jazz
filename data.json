@@ -79,16 +79,16 @@
     {
       "venueId": "swing",
       "month": "2026-12",
-      "status": "ok",
-      "reason": "取得済み",
-      "count": 12,
+      "status": "failed",
+      "reason": "取得失敗",
+      "count": 0,
       "kept": 12
     },
     {
       "venueId": "swing",
       "month": "2027-01",
-      "status": "ok",
-      "reason": "取得済み",
+      "status": "partial",
+      "reason": "一部取得",
       "count": 17,
       "kept": 17
     },
@@ -337,9 +337,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/detail/dtl_ev-21657_1_1788219976.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-19",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-19",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-19",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_yokohama",
@@ -1801,9 +1801,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/detail/dtl_ev-21610_1_1784865981.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_yokohama",
@@ -2637,9 +2637,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21750/detail/dtl_ev-21748_1_1791856850.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21750&date=2026-12-30",
-      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21750&date=2026-12-30",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21750&date=2026-12-30",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "bluenote",
@@ -3816,9 +3816,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21747/detail/dtl_ev-21747_1_1792030131.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21747&date=2027-01-10",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21747&date=2027-01-10",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21747&date=2027-01-10",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "bluenote",
@@ -6478,9 +6478,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21789/detail/dtl_ev-21789_1_1793156046.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21789&date=2027-01-25",
-      "reservationUrl": null,
+      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21789&date=2027-01-25",
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21789&date=2027-01-25",
-      "reservationStatus": "check"
+      "reservationStatus": "web"
     },
     {
       "venueId": "billboard_tokyo",
@@ -7663,7 +7663,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-19T00:27:58.873Z",
+  "updatedAt": "2026-12-19T15:02:29.965Z",
   "venues": [
     {
       "area": "near",
