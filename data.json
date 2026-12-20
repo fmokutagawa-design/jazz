@@ -17,8 +17,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 14,
-      "kept": 14
+      "count": 13,
+      "kept": 13
     },
     {
       "venueId": "dolphy",
@@ -33,8 +33,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 12,
-      "kept": 12
+      "count": 11,
+      "kept": 11
     },
     {
       "venueId": "bluenote",
@@ -49,8 +49,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 12,
-      "kept": 12
+      "count": 11,
+      "kept": 11
     },
     {
       "venueId": "cottonclub",
@@ -65,8 +65,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 9,
-      "kept": 9
+      "count": 7,
+      "kept": 7
     },
     {
       "venueId": "kingsbar",
@@ -81,8 +81,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 11,
-      "kept": 11
+      "count": 10,
+      "kept": 10
     },
     {
       "venueId": "swing",
@@ -97,8 +97,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 6,
-      "kept": 6
+      "count": 5,
+      "kept": 5
     },
     {
       "venueId": "first",
@@ -113,8 +113,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 10,
-      "kept": 10
+      "count": 9,
+      "kept": 9
     },
     {
       "venueId": "kanmachi63",
@@ -161,8 +161,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 20,
-      "kept": 20
+      "count": 18,
+      "kept": 18
     },
     {
       "venueId": "billboard_yokohama",
@@ -177,8 +177,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 20,
-      "kept": 20
+      "count": 18,
+      "kept": 18
     },
     {
       "venueId": "billboard_tokyo",
@@ -193,8 +193,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 12,
-      "kept": 12
+      "count": 11,
+      "kept": 11
     },
     {
       "venueId": "pitinn",
@@ -225,8 +225,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 11,
-      "kept": 11
+      "count": 10,
+      "kept": 10
     },
     {
       "venueId": "alfie",
@@ -241,8 +241,8 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 11,
-      "kept": 11
+      "count": 10,
+      "kept": 10
     },
     {
       "venueId": "naru",
@@ -255,17 +255,17 @@
     {
       "venueId": "sometime",
       "month": "2026-12",
-      "status": "failed",
-      "reason": "取得失敗",
-      "count": 0,
+      "status": "ok",
+      "reason": "取得済み",
+      "count": 11,
       "kept": 0
     },
     {
       "venueId": "sometime",
       "month": "2027-01",
-      "status": "failed",
-      "reason": "取得失敗",
-      "count": 0,
+      "status": "ok",
+      "reason": "取得済み",
+      "count": 33,
       "kept": 0
     },
     {
@@ -286,203 +286,6 @@
     }
   ],
   "events": [
-    {
-      "venueId": "alfie",
-      "date": "2026-12-20",
-      "open": "18:45",
-      "start": "19:15",
-      "artist": "[jazz] 海老沢一博(ds) \"KEEP GOING\" featuring 林正樹(pf) 須川崇志(b)",
-      "price": "¥6600",
-      "image": "https://alfie.tokyo/liveReport/2019/DSC02919.jpg",
-      "media": [],
-      "source": "https://alfie.tokyo/schedule/202612.html"
-    },
-    {
-      "venueId": "billboard_tokyo",
-      "date": "2026-12-20",
-      "open": "15:30",
-      "start": "16:30",
-      "artist": "iri 10th Anniversary LIVE “after party” AT BILLBOARD LIVE TOKYO",
-      "price": "10,500円〜",
-      "image": "https://www.billboard-live.com/public/event_img/ev-21762/detail/dtl_ev-21762_1_1792398147.jpg",
-      "media": [],
-      "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21762&date=2026-12-20",
-      "reservationUrl": null,
-      "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21762&date=2026-12-20",
-      "reservationStatus": "check"
-    },
-    {
-      "venueId": "billboard_tokyo",
-      "date": "2026-12-20",
-      "open": "18:30",
-      "start": "19:30",
-      "artist": "iri 10th Anniversary LIVE “after party” AT BILLBOARD LIVE TOKYO",
-      "price": "10,500円〜",
-      "image": "https://www.billboard-live.com/public/event_img/ev-21762/detail/dtl_ev-21762_1_1792398147.jpg",
-      "media": [],
-      "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21762&date=2026-12-20",
-      "reservationUrl": null,
-      "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21762&date=2026-12-20",
-      "reservationStatus": "check"
-    },
-    {
-      "venueId": "billboard_yokohama",
-      "date": "2026-12-20",
-      "open": "15:00",
-      "start": "16:00",
-      "artist": "ISSA Premium Live at Billboard Live 2026",
-      "price": "12,300円〜",
-      "image": "https://www.billboard-live.com/public/event_img/ev-21729/detail/dtl_ev-21729_1_1790735875.jpg",
-      "media": [],
-      "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21729&date=2026-12-20",
-      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21729&date=2026-12-20",
-      "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21729&date=2026-12-20",
-      "reservationStatus": "web"
-    },
-    {
-      "venueId": "billboard_yokohama",
-      "date": "2026-12-20",
-      "open": "18:00",
-      "start": "19:00",
-      "artist": "ISSA Premium Live at Billboard Live 2026",
-      "price": "12,300円〜",
-      "image": "https://www.billboard-live.com/public/event_img/ev-21729/detail/dtl_ev-21729_1_1790735875.jpg",
-      "media": [],
-      "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21729&date=2026-12-20",
-      "reservationUrl": null,
-      "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21729&date=2026-12-20",
-      "reservationStatus": "check"
-    },
-    {
-      "venueId": "bluenote",
-      "date": "2026-12-20",
-      "open": "公式で確認",
-      "start": "公式で確認",
-      "artist": "kanekoayanoと荒地のエリカたち live",
-      "price": "¥7,700",
-      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4028.jpg",
-      "media": [],
-      "source": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4028",
-      "reservationUrl": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4028",
-      "detailUrl": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4028",
-      "reservationStatus": "web"
-    },
-    {
-      "venueId": "cottonclub",
-      "date": "2026-12-20",
-      "open": "公式で確認",
-      "start": "公式で確認",
-      "artist": "Salyu × Strings A Christmas Evening of Light",
-      "price": "¥8,800",
-      "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5770.jpg",
-      "media": [],
-      "source": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5770",
-      "reservationUrl": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5770",
-      "detailUrl": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5770",
-      "reservationStatus": "web"
-    },
-    {
-      "venueId": "dolphy",
-      "date": "2026-12-20",
-      "open": "16:00",
-      "start": "17:00",
-      "artist": "Ai Furusato(p)カルテット 坂井紅介(b)大儀見海(ds)大儀見元(perc)",
-      "price": "5500円",
-      "image": "https://dolphy-jazzspot.com/musician/s_furusato_ai.jpg",
-      "media": [],
-      "source": "https://dolphy-jazzspot.com/live_schedule.html"
-    },
-    {
-      "venueId": "first",
-      "date": "2026-12-20",
-      "open": "14:30",
-      "start": "14:30",
-      "artist": "strings and voice, before nightfall in December",
-      "price": "￥3,000",
-      "image": null,
-      "media": [],
-      "source": "https://naniaru.com/events/view/15330"
-    },
-    {
-      "venueId": "kanmachi63",
-      "date": "2026-12-20",
-      "open": "14:30",
-      "start": "15:00",
-      "artist": "pf synth望月慎一郎 SOLO 1st19:00~ fl.酒井麻生代 90分1セット SOLO",
-      "price": "3,300円",
-      "image": null,
-      "media": [],
-      "source": "http://kanmachi63.blog.fc2.com/"
-    },
-    {
-      "venueId": "kingsbar",
-      "date": "2026-12-20",
-      "open": "公式で確認",
-      "start": "13:30",
-      "artist": "川崎真由美 Jazz Vocal Live",
-      "price": "3000円",
-      "image": "https://livebar.net/storage/shops/branding/1c87b51a-7de4-45a6-9659-39906e75161f_display.jpg",
-      "media": [],
-      "source": "https://livebar.net/kingsbar/events/5424"
-    },
-    {
-      "venueId": "kingsbar",
-      "date": "2026-12-20",
-      "open": "公式で確認",
-      "start": "18:00",
-      "artist": "Music Party vol.40",
-      "price": "2900円",
-      "image": "https://livebar.net/storage/shops/branding/1c87b51a-7de4-45a6-9659-39906e75161f_display.jpg",
-      "media": [],
-      "source": "https://livebar.net/kingsbar/events/5425"
-    },
-    {
-      "venueId": "naru",
-      "date": "2026-12-20",
-      "open": "18:00",
-      "start": "19:00",
-      "secondStart": "20:30",
-      "artist": "山田 穣 as 小沢咲希 p 山下弘治 b 海野俊輔 ds",
-      "price": "公式で確認",
-      "image": null,
-      "media": [],
-      "source": "http://ocha-naru.com/schedule/",
-      "detailUrl": "http://ocha-naru.com/schedule/",
-      "reservationUrl": "http://ocha-naru.com/reservation/",
-      "reservationStatus": "web"
-    },
-    {
-      "venueId": "pitinn",
-      "date": "2026-12-20",
-      "open": "19:00",
-      "start": "19:30",
-      "artist": "ピアノトリオ A.P.J.",
-      "lineup": "難波弘之(P)水野正敏(B)池長一美(Ds)",
-      "price": "￥4,400",
-      "image": "https://pit-inn.com/pit-inn/wp-content/uploads/2025/10/1214apj.jpg",
-      "media": [],
-      "source": "https://pit-inn.com/artist_live_info/261220a-p-j/",
-      "detailUrl": "https://pit-inn.com/artist_live_info/261220a-p-j/",
-      "reservationUrl": null,
-      "reservationStatus": "check"
-    },
-    {
-      "venueId": "swing",
-      "date": "2026-12-20",
-      "open": "17:00",
-      "start": "18:00",
-      "artist": "12.20(日) vo.佐藤 ひびき",
-      "price": "6,000円",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/08/IMG_9733.jpeg",
-      "media": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=lkXjYjmJbUs"
-        }
-      ],
-      "source": "https://ginzaswing.jp/20261220-2/",
-      "secondStart": "19:30"
-    },
     {
       "venueId": "alfie",
       "date": "2026-12-21",
@@ -633,6 +436,20 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2026-12-21",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "★X’mas Special Night★ 河原 厚子（vo） 荻原 亮（g） 河原 秀夫（b） 小泉 高之（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53700/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797668827739",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "swing",
       "date": "2026-12-21",
       "open": "18:00",
@@ -703,9 +520,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/detail/dtl_ev-21657_1_1788219976.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-22",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-22",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-22",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_tokyo",
@@ -851,6 +668,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/261222umezu/",
       "detailUrl": "https://pit-inn.com/artist_live_info/261222umezu/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2026-12-22",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "★X’mas Special Night★ 大石 学（p） 伊藤 君子（vo）",
+      "price": "3,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53703/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797668827739",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -1072,6 +903,20 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2026-12-23",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "★X’mas Special Night★ 出口 優日（vo） 関根 敏行（p） 吉田 豊（b） 久米 雅之（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53706/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797668827739",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "swing",
       "date": "2026-12-23",
       "open": "18:00",
@@ -1272,13 +1117,27 @@
       "date": "2026-12-24",
       "open": "19:00",
       "start": "19:30",
-      "artist": "菊地成孔 3DAYS — デュオ with 大友良英",
+      "artist": "菊地成孔 3DAYS — デュオ with 大友良英 チケット売り切れ",
       "lineup": "菊地成孔Ｘ大友良英",
-      "price": "￥5,500",
+      "price": "公式で確認",
       "image": "https://pit-inn.com/pit-inn/wp-content/uploads/2023/10/1216kikuchi.jpg",
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/261224kikuchi/",
       "detailUrl": "https://pit-inn.com/artist_live_info/261224kikuchi/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2026-12-24",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "★X’mas Special Night★ 清水 秀子（vo） 羽仁 知治（p） 斉藤 誠（b） 加納 樹麻（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53709/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797668827739",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -1512,6 +1371,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/261225kikuchi/",
       "detailUrl": "https://pit-inn.com/artist_live_info/261225kikuchi/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2026-12-25",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "★X’mas Special Night★ 鈴木 道子（vo） 池田 篤（sax） 吉田 桂一（p） 横山 裕（b） 小泉 高之（ds）",
+      "price": "3,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53712/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797668827739",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -1969,6 +1842,34 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2026-12-27",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "ENCOUNTER 浜崎 航（sax） 堀 秀彰（p） 高瀬 裕（b） 広瀬 潤次（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53721/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797668827739",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2026-12-27",
+      "open": "12:00",
+      "start": "13:00",
+      "secondStart": "14:30",
+      "artist": "TReS 早坂 紗知（sax） RIO（sax） 永田 利樹（b） ＋斉藤 タカヤ（p）",
+      "price": "2,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53724/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797668827739",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "swing",
       "date": "2026-12-27",
       "open": "16:00",
@@ -2180,6 +2081,20 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2026-12-28",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "近藤 和彦（sax）4 魚返 明未（p） 安ヵ川 大樹（b） 横山 和明（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53727/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797668827739",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "swing",
       "date": "2026-12-28",
       "open": "18:00",
@@ -2385,6 +2300,20 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2026-12-29",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "福田 重男（p）3 金森 もとい（b） 小松 伸之（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53730/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797668827739",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "swing",
       "date": "2026-12-29",
       "open": "17:00",
@@ -2546,6 +2475,20 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2026-12-30",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "竹内 直（sax）4 ディビット・ブライアント（p） 井上 陽介（b） ジーン・ジャクソン（ds）",
+      "price": "3,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53637/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797668827739",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "swing",
       "date": "2026-12-30",
       "open": "16:00",
@@ -2633,6 +2576,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/261231year-end/",
       "detailUrl": "https://pit-inn.com/artist_live_info/261231year-end/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2026-12-31",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "12.31 thu New Year‘s Eve～CountDown!! 清水 絵理子（p）3 林 栄一（sax） 安東 昇（b） 中村 恵介（tp）5 吉本 章紘（sax） 市川 空（p） 金森 もとい（b） 高橋 直希（ds） 19:00 open / 20:00 start",
+      "price": "4,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53738/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797668827739",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -2994,6 +2951,20 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2027-01-05",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "ペンタグラム 河原 秀夫（b） 井上 信平（fl） 竹中 俊二（g） 福田 重男（p） ジーン・重村（ds）",
+      "price": "3,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53823/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "alfie",
       "date": "2027-01-06",
       "open": "18:45",
@@ -3083,6 +3054,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270106/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270106/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-06",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "megasameta 続木 徹（p） 高橋 智己（sax） 河原 秀夫（b） 安藤 正則（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53826/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -3183,6 +3168,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270107off/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270107off/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-07",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "岩崎 佳子（p） 宮野 裕司（sax） 小畑 和彦（g） 土井 孝幸（b）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53829/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -3329,6 +3328,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270108smash/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270108smash/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-08",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "Ms‘3 峰 厚介（sax） 守谷 美由貴（sax） 永武 幹子（p）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53832/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -3565,6 +3578,34 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2027-01-09",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "故・橋本 信二（g）の誕生日に送る追悼LIVE 梶原 まり子（vo） 西尾 健一（tp） 永武 幹子（p） 米木 康志（b） 本田 珠也（ds）",
+      "price": "3,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53835/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-09",
+      "open": "12:00",
+      "start": "13:00",
+      "secondStart": "14:30",
+      "artist": "大石 学（p） solo",
+      "price": "2,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53838/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "wonderwall",
       "date": "2027-01-09",
       "open": "17:30",
@@ -3729,6 +3770,34 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270110triple/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270110triple/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-10",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "村田 憲一郎（ds）5 高澤 綾（tp） 中島 朱葉（sax） 吉田 桂一（p） 飯田 雅春（b）",
+      "price": "3,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53844/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-10",
+      "open": "12:00",
+      "start": "13:00",
+      "secondStart": "14:30",
+      "artist": "斉藤 タカヤ（p） 伊藤 寛康（b） TANSEI（tap）",
+      "price": "2,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/51555/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -3919,6 +3988,34 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2027-01-11",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "松島 啓之（tp）4 今泉 正明（p） 上村 信（b） 広瀬 潤次（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53847/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-11",
+      "open": "12:00",
+      "start": "13:00",
+      "secondStart": "14:30",
+      "artist": "小泉 明子（vo/p） 宮野 弘紀（g） 海沼 正利（perc）",
+      "price": "2,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53853/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "wonderwall",
       "date": "2027-01-11",
       "open": "16:30",
@@ -4036,6 +4133,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270112imamura/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270112imamura/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-12",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "Nautilus 佐々木 俊之（ds） 中林 万里子（key） 梅沢 茂樹（b）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53856/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -4191,6 +4302,20 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2027-01-13",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "もっとまじめトリオ 中西 暁子（tp） 小沢 咲希（p） 大塚 義将（b） ＋山﨑 隼（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53858/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "swing",
       "date": "2027-01-13",
       "open": "公式で確認",
@@ -4329,6 +4454,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270114watanabe/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270114watanabe/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-14",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "城戸 夕果（fl） 伊藤 志宏（p） コモブチ・樹一郎（b） 岡部 洋一（perc）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/51564/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -4524,6 +4663,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270115quintet/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270115quintet/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-15",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "たなか かつこ（p）3 安ヵ川 大樹（b） ジーン・ジャクソン（ds）",
+      "price": "3,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53865/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -4724,6 +4877,34 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2027-01-16",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "SUPER FUNKY 西村 知恵（vo） 吉岡 秀晃（p） 河上 修（b） 北原 雅彦（tb）",
+      "price": "4,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53871/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-16",
+      "open": "12:00",
+      "start": "13:00",
+      "secondStart": "14:30",
+      "artist": "AYURI-BA 太宰 百合（p） 橋本 歩（cello） 馬場 孝喜（g）",
+      "price": "2,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53868/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "swing",
       "date": "2027-01-16",
       "open": "公式で確認",
@@ -4884,6 +5065,34 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2027-01-17",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "秋山 一将（g） Birthday LIVE!! 山田 丈造（tp） 久保田 隆（p） 高梨 道生（b） 井上 功一（ds）",
+      "price": "3,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53874/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-17",
+      "open": "12:00",
+      "start": "13:00",
+      "secondStart": "14:30",
+      "artist": "佐藤 達哉（sax） 早川 由紀子（p）",
+      "price": "2,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53877/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "alfie",
       "date": "2027-01-18",
       "open": "18:45",
@@ -5024,6 +5233,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270118blacksheep/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270118blacksheep/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-18",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "Auima 国定 雅子（vo/p） 進藤 洋樹（g） 片野 吾朗（b） 秋葉 正樹（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53880/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -5217,6 +5440,20 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2027-01-19",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "Ken‘s Trio Plus 金子 健（b） 魚返 明未（p） 平田 晃一（g） 山﨑 隼（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53883/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "wonderwall",
       "date": "2027-01-19",
       "open": "18:00",
@@ -5402,6 +5639,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270120ogaeri/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270120ogaeri/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-20",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "久米 雅之（ds）5 高瀬 龍一（tp） 緑川 英徳（sax） 関根 敏行（p） 吉田 豊（b）",
+      "price": "3,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53886/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -5605,6 +5856,20 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2027-01-21",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "中村 誠一（sax）4 吉岡 秀晃（p） 清水 昭好（b） 小泉 高之（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53889/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "swing",
       "date": "2027-01-21",
       "open": "公式で確認",
@@ -5800,6 +6065,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270122watanabe/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270122watanabe/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-22",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "01.22 f ri 2set Lakeside Struttin’ Band タイロン・橋本（vo/g） ウスダ・ミホ（vo/key） 包国 充（sax） 植田 充弘（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53892/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -6015,6 +6294,20 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2027-01-23",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "チャリート（ vo） 菊池 太光（p） 金森 もとい（b） 濱田 省吾（ds）",
+      "price": "3,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53901/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "swing",
       "date": "2027-01-23",
       "open": "公式で確認",
@@ -6224,6 +6517,34 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2027-01-24",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "佐伯 ひろみ（vo） 市川 空（p） 粟谷 巧（b） 木村 紘（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53904/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-24",
+      "open": "12:00",
+      "start": "13:00",
+      "secondStart": "14:30",
+      "artist": "佐藤 達哉（sax）4 瀬田 創太（p） 早川 哲也（b） 関根 豊明（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53907/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "swing",
       "date": "2027-01-24",
       "open": "公式で確認",
@@ -6277,9 +6598,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21789/detail/dtl_ev-21789_1_1793156046.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21789&date=2027-01-25",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21789&date=2027-01-25",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21789&date=2027-01-25",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_tokyo",
@@ -6386,6 +6707,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270125mizutani/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270125mizutani/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-25",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "竹内 直（sax）4 後藤 浩二（p） 井上 陽介（b） ジーン・ジャクソン（ds）",
+      "price": "3,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53910/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -6576,6 +6911,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270126mine/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270126mine/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-26",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "サブトーンの会 上野 まこと（sax） 長野 次郎（sax） Fuming（p）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/51609/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -6779,6 +7128,20 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2027-01-27",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "土田 晴信（org）3 井上 智（g） 中道 みさき（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53913/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "wonderwall",
       "date": "2027-01-27",
       "open": "18:00",
@@ -6932,6 +7295,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270128okazawa/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270128okazawa/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-28",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "BIG CATCH 浜崎 航（sax） 松本 茜（p） 大塚 義将（b） 広瀬 潤次（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53916/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -7128,6 +7505,20 @@
       "media": [],
       "source": "https://pit-inn.com/artist_live_info/270129matsubara/",
       "detailUrl": "https://pit-inn.com/artist_live_info/270129matsubara/",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-29",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "NOZOMI （vo/vln） 岩崎 大輔（p） 吉田 豊（b） 井上 功一（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/51621/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
       "reservationUrl": null,
       "reservationStatus": "check"
     },
@@ -7445,6 +7836,34 @@
       "reservationStatus": "check"
     },
     {
+      "venueId": "sometime",
+      "date": "2027-01-31",
+      "open": "18:00",
+      "start": "19:00",
+      "secondStart": "20:30",
+      "artist": "清水 秀子（vo） 板垣 光弘（p） 斉藤 誠（b） 安藤 正則（ds）",
+      "price": "3,000円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53928/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
+      "venueId": "sometime",
+      "date": "2027-01-31",
+      "open": "12:00",
+      "start": "13:00",
+      "secondStart": "14:30",
+      "artist": "高田 ひろ子（p）3 小美濃 悠太（b） 岩瀬 立飛（ds）",
+      "price": "2,500円",
+      "image": "https://www.sometime.co.jp/sometime/_src/53942/13923853_1646003345716463_2072230070066444367_o_3.jpg?v=1797214508709",
+      "media": [],
+      "source": "https://www.sometime.co.jp/sometime/live202701.html",
+      "reservationUrl": null,
+      "reservationStatus": "check"
+    },
+    {
       "venueId": "wonderwall",
       "date": "2027-01-31",
       "open": "14:30",
@@ -7462,7 +7881,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-19T23:53:02.302Z",
+  "updatedAt": "2026-12-20T15:17:52.300Z",
   "venues": [
     {
       "area": "near",
