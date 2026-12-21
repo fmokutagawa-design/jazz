@@ -258,7 +258,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 11,
-      "kept": 0
+      "kept": 11
     },
     {
       "venueId": "sometime",
@@ -266,7 +266,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 33,
-      "kept": 0
+      "kept": 33
     },
     {
       "venueId": "venus",
@@ -7881,7 +7881,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-20T15:17:52.300Z",
+  "updatedAt": "2026-12-21T00:24:28.768Z",
   "venues": [
     {
       "area": "near",
