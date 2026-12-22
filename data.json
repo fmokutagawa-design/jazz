@@ -511,7 +511,7 @@
       "media": [],
       "source": "https://wonderwall-yokohama.jp/schedule/kenken-yukino-session/",
       "secondStart": "20:10",
-      "lineup": "KenKen(B) 松浦千昇(Ds) 田中邦和(sax) TAIHEI(P) (Suchmos,賽)",
+      "lineup": "KenKen(B) 松浦千昇(Ds) 田中邦和(sax) TAIHEI(P)",
       "note": "※ご予約開始は10/5(mon)20:00-となります ※本公演は入替無しの休憩有りの2ステージ制です。(限定34席) ※開場15分前から整列となります。 ※チケット番号順に入場、ご案内となります。(複数人数の場合は揃ってからの入場となります) ※写真、動画撮影、録音・配信等の行為は禁止とさせていただきます。 ※チケットのキャンセルはリセール機能をご利用ください",
       "reservationUrl": "https://tiget.net/events/528151",
       "detailUrl": "https://wonderwall-yokohama.jp/schedule/kenken-yukino-session/",
@@ -1219,7 +1219,7 @@
       "media": [],
       "source": "https://wonderwall-yokohama.jp/schedule/%e8%b3%bd-live-at-wonderwall-yokohama-2026/",
       "secondStart": "21:30",
-      "lineup": "TAIHEI(P) (Suchmos,賽) 佐瀬悠輔(tp) 岩見継吾(b) 松浦千昇(Ds)",
+      "lineup": "TAIHEI(P) 佐瀬悠輔(tp) 岩見継吾(b) 松浦千昇(Ds)",
       "note": "※本公演は入れ替え制です。 ※一回の公演時間は約70分を予定しております。 ※開場15分前から整列となります。 ※チケット番号順に入場、ご案内となります。(複数人数の場合は揃ってからの入場となります) ※録音・録画・撮影・配信等の行為は禁止とさせていただきます。 ※チケットのキャンセルは承っておりません。(当日ご来場が難しい場合は後日お振込手続きをいただきます。予めご了承ください。)",
       "reservationUrl": "https://tiget.net/events/543057",
       "detailUrl": "https://wonderwall-yokohama.jp/schedule/%e8%b3%bd-live-at-wonderwall-yokohama-2026/",
@@ -1965,9 +1965,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21679/detail/dtl_ev-21677_1_1788520089.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/tokyo/show?event_id=ev-21679&date=2026-12-29",
-      "reservationUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21679&date=2026-12-29",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21679&date=2026-12-29",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "billboard_yokohama",
@@ -7684,7 +7684,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-21T19:03:16.630Z",
+  "updatedAt": "2026-12-22T02:41:35.203Z",
   "venues": [
     {
       "area": "near",
