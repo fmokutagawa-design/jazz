@@ -90,7 +90,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 18,
-      "kept": 17
+      "kept": 18
     },
     {
       "venueId": "first",
@@ -186,7 +186,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 48,
-      "kept": 46
+      "kept": 48
     },
     {
       "venueId": "pitinn",
@@ -7492,7 +7492,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-22T16:52:16.575Z",
+  "updatedAt": "2026-12-23T01:21:47.091Z",
   "venues": [
     {
       "area": "near",
