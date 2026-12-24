@@ -90,7 +90,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 19,
-      "kept": 18
+      "kept": 19
     },
     {
       "venueId": "first",
@@ -106,7 +106,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 14,
-      "kept": 13
+      "kept": 14
     },
     {
       "venueId": "kanmachi63",
@@ -6147,7 +6147,7 @@
       "date": "2027-01-26",
       "open": "18:45",
       "start": "19:15",
-      "artist": "[jazz] \"Electric BeBoplicity Band\" 鈴木宏紀(ds) 荻原亮(g) 馬場孝喜(g) 織原良次(eb)",
+      "artist": "[jazz] \"Electric BeBoplicity Band\" 鈴木宏紀(ds) David Negrete(s) 荻原亮(g) 馬場孝喜(g) 織原良次(eb)",
       "price": "￥5500",
       "image": null,
       "media": [],
@@ -7278,7 +7278,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-23T16:41:22.032Z",
+  "updatedAt": "2026-12-24T01:26:18.723Z",
   "venues": [
     {
       "area": "near",
