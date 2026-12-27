@@ -65,7 +65,7 @@
       "month": "2026-12",
       "status": "ok",
       "reason": "取得済み",
-      "count": 3,
+      "count": 4,
       "kept": 3
     },
     {
@@ -111,17 +111,17 @@
     {
       "venueId": "kanmachi63",
       "month": "2026-12",
-      "status": "ok",
-      "reason": "取得済み",
-      "count": 3,
+      "status": "failed",
+      "reason": "取得失敗",
+      "count": 0,
       "kept": 3
     },
     {
       "venueId": "kanmachi63",
       "month": "2027-01",
-      "status": "ok",
-      "reason": "取得済み",
-      "count": 21,
+      "status": "failed",
+      "reason": "取得失敗",
+      "count": 0,
       "kept": 21
     },
     {
@@ -663,6 +663,17 @@
       "image": null,
       "media": [],
       "source": "http://kanmachi63.blog.fc2.com/"
+    },
+    {
+      "venueId": "kingsbar",
+      "date": "2026-12-28",
+      "open": "公式で確認",
+      "start": "13:00",
+      "artist": "6年振り完全復活忘年会",
+      "price": "4000円",
+      "image": "https://livebar.net/storage/shops/branding/1c87b51a-7de4-45a6-9659-39906e75161f_display.jpg",
+      "media": [],
+      "source": "https://livebar.net/kingsbar/events/5858"
     },
     {
       "venueId": "naru",
@@ -6556,7 +6567,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-26T15:44:52.690Z",
+  "updatedAt": "2026-12-27T00:41:44.852Z",
   "venues": [
     {
       "area": "near",
