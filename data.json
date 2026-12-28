@@ -90,7 +90,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 21,
-      "kept": 19
+      "kept": 21
     },
     {
       "venueId": "first",
@@ -6358,7 +6358,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-27T16:16:21.732Z",
+  "updatedAt": "2026-12-28T01:01:37.065Z",
   "venues": [
     {
       "area": "near",
