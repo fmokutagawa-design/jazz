@@ -90,7 +90,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 24,
-      "kept": 21
+      "kept": 24
     },
     {
       "venueId": "first",
@@ -111,17 +111,17 @@
     {
       "venueId": "kanmachi63",
       "month": "2026-12",
-      "status": "failed",
-      "reason": "取得失敗",
-      "count": 0,
+      "status": "ok",
+      "reason": "取得済み",
+      "count": 1,
       "kept": 1
     },
     {
       "venueId": "kanmachi63",
       "month": "2027-01",
-      "status": "failed",
-      "reason": "取得失敗",
-      "count": 0,
+      "status": "ok",
+      "reason": "取得済み",
+      "count": 21,
       "kept": 21
     },
     {
@@ -1031,7 +1031,7 @@
       "start": "公式で確認",
       "artist": "2027.1.4(月) cl.谷口 英治 sp ゲストVib.大井 貴司",
       "price": "¥5,000",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/IMG_0339.jpeg",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/%E8%A1%A8%E7%B4%99270104%E8%B0%B7%E5%8F%A3%E5%A4%A7%E4%BA%95.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270104-2/"
     },
@@ -1264,7 +1264,7 @@
       "start": "公式で確認",
       "artist": "1.6(水) sax.石崎 忍",
       "price": "¥5,000",
-      "image": "http://ginzaswing.jp/wp22/wp-content/uploads/2022/12/000014ogp.png",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/12/%E8%A1%A8%E7%B4%99270106%E7%9F%B3%E5%B4%8E.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270106-2/"
     },
@@ -1389,9 +1389,9 @@
       "start": "公式で確認",
       "artist": "1.7(木) dr.サバオ渡辺 with dear friends",
       "price": "¥5,000",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/IMG_9920.jpeg",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/%E8%A1%A8%E7%B4%99270107%E3%82%B5%E3%83%90%E3%82%AA.jpg",
       "media": [],
-      "source": "https://ginzaswing.jp/1-7%e6%9c%a8-dr-%e3%82%b5%e3%83%90%e3%82%aa%e6%b8%a1%e8%be%ba-with-dear-friends/"
+      "source": "https://ginzaswing.jp/20270107-2/"
     },
     {
       "venueId": "wonderwall",
@@ -1549,7 +1549,7 @@
       "start": "公式で確認",
       "artist": "1.8(金) as.堤 智恵子",
       "price": "¥5,000",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/12/IMG_0175.jpeg",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/12/%E8%A1%A8%E7%B4%99270108%E5%A0%A4.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270108-3/"
     },
@@ -2382,7 +2382,7 @@
       "start": "公式で確認",
       "artist": "1.12(火) Vib.松山 夏子",
       "price": "¥5,000",
-      "image": "http://ginzaswing.jp/wp22/wp-content/uploads/2022/12/000014ogp.png",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/12/%E8%A1%A8%E7%B4%99270112%E6%9D%BE%E5%B1%B1.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270112-2/"
     },
@@ -2558,7 +2558,7 @@
       "start": "公式で確認",
       "artist": "1.13(水) gt.田辺 充邦 バースデーライブ ゲストvo.坂井レイラ",
       "price": "¥5,000",
-      "image": "http://ginzaswing.jp/wp22/wp-content/uploads/2022/12/000014ogp.png",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/12/%E8%A1%A8%E7%B4%99270113%E7%94%B0%E8%BE%BA.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270113-2/"
     },
@@ -2714,7 +2714,7 @@
       "start": "公式で確認",
       "artist": "1.14(木) cl.北村 英治",
       "price": "¥6,500",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/IMG_9770.jpeg",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/%E8%A1%A8%E7%B4%99270114%E5%8C%97%E6%9D%91%E5%8F%B3%E8%BF%91.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270114-2/"
     },
@@ -3147,7 +3147,7 @@
       "start": "公式で確認",
       "artist": "1.16(土) cl.後藤 雅広 p.後藤 千香",
       "price": "¥5,000",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/IMG_9772.jpeg",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/%E8%A1%A8%E7%B4%99270116%E5%BE%8C%E8%97%A4.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270116-2/"
     },
@@ -3493,7 +3493,7 @@
       "start": "公式で確認",
       "artist": "1.18(月) p.後藤 沙紀 vib.中島 香里",
       "price": "¥5,000",
-      "image": "http://ginzaswing.jp/wp22/wp-content/uploads/2022/12/000014ogp.png",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/12/%E8%A1%A8%E7%B4%99270118%E5%BE%8C%E8%97%A4%E4%B8%AD%E5%B3%B6.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270118-2/"
     },
@@ -3707,7 +3707,7 @@
       "start": "公式で確認",
       "artist": "1.19(火) b.古野 光昭 フルノーツ sax.太田 剣",
       "price": "¥5,000",
-      "image": "http://ginzaswing.jp/wp22/wp-content/uploads/2022/12/000014ogp.png",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/12/%E8%A1%A8%E7%B4%99270119%E5%8F%A4%E9%87%8E.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270119-2/"
     },
@@ -4145,7 +4145,7 @@
       "start": "公式で確認",
       "artist": "1.21(木) dr.八城邦義 クインテット",
       "price": "¥5,000",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/IMG_9773.jpeg",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/%E8%A1%A8%E7%B4%99270121%E5%85%AB%E5%9F%8E-1.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/2027-0121/"
     },
@@ -4358,7 +4358,7 @@
       "start": "公式で確認",
       "artist": "1.22(金) tp.p.藤井 空 vib.本澤なおゆき",
       "price": "¥5,500",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/IMG_0186.jpeg",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/%E8%A1%A8%E7%B4%99270122%E8%97%A4%E4%BA%95%E7%A9%BA%E6%9C%AC%E6%BE%A4.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270122-2/"
     },
@@ -4820,7 +4820,7 @@
       "start": "公式で確認",
       "artist": "1.24(日) cl.花岡 詠二 スヰングオールスターズ",
       "price": "¥5,000",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/IMG_9775.jpeg",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/%E8%A1%A8%E7%B4%99270124%E8%8A%B1%E5%B2%A1.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270124-2/"
     },
@@ -5011,7 +5011,7 @@
       "start": "公式で確認",
       "artist": "1.25(月) vo.益子 麻奈",
       "price": "¥5,000",
-      "image": "http://ginzaswing.jp/wp22/wp-content/uploads/2022/12/000014ogp.png",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/12/%E8%A1%A8%E7%B4%99270125%E7%9B%8A%E5%AD%90.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270125-2/"
     },
@@ -5215,7 +5215,7 @@
       "start": "公式で確認",
       "artist": "1.26(火) ds.大槻&#8221;KALTA&#8221;英宣",
       "price": "¥5,000",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/12/IMG_0348.jpeg",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/12/%E8%A1%A8%E7%B4%99270128%E5%8C%97%E6%9D%91%E8%B0%B7%E5%8F%A3%E7%9F%B3%E5%B7%9D.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270126-2/"
     },
@@ -5428,7 +5428,7 @@
       "start": "公式で確認",
       "artist": "1.27(水) gt.浅葉 裕文 sax,cl.宮崎 佳彦 vo.出口 優日",
       "price": "¥5,000",
-      "image": "http://ginzaswing.jp/wp22/wp-content/uploads/2022/12/000014ogp.png",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/12/%E8%A1%A8%E7%B4%99270127%E6%B5%85%E8%91%89.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270127-2/"
     },
@@ -5610,7 +5610,7 @@
       "start": "公式で確認",
       "artist": "1.28(木) cl.北村 英治 cl.谷口 英治 ts.石川 周之介",
       "price": "¥6,500",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/IMG_9770-1.jpeg",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/%E8%A1%A8%E7%B4%99270128%E5%8C%97%E6%9D%91%E8%B0%B7%E5%8F%A3%E7%9F%B3%E5%B7%9D.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270128-2/"
     },
@@ -5820,7 +5820,7 @@
       "start": "公式で確認",
       "artist": "1.29(金) vln.寺井 尚子",
       "price": "¥8,000",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/IMG_9885.jpeg",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/%E8%A1%A8%E7%B4%99270129%E5%AF%BA%E4%BA%95-1.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270129-2/"
     },
@@ -5990,7 +5990,7 @@
       "start": "公式で確認",
       "artist": "1.30(土) vo.アン・サリー【DUO】p.小林 創",
       "price": "¥7,000",
-      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/IMG_9790.jpeg",
+      "image": "https://ginzaswing.jp/wp22/wp-content/uploads/2026/11/%E8%A1%A8%E7%B4%99270130%E3%82%A2%E3%83%B3%E3%82%B5%E3%83%AA%E3%83%BC%E5%B0%8F%E6%9E%97%E5%89%B5.jpg",
       "media": [],
       "source": "https://ginzaswing.jp/20270130-2/"
     },
@@ -6172,7 +6172,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-28T20:05:08.623Z",
+  "updatedAt": "2026-12-29T03:42:28.897Z",
   "venues": [
     {
       "area": "near",
