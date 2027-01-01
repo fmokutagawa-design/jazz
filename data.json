@@ -26,7 +26,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 30,
-      "kept": 0
+      "kept": 30
     },
     {
       "venueId": "bluenote",
@@ -42,7 +42,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 27,
-      "kept": 0
+      "kept": 27
     },
     {
       "venueId": "cottonclub",
@@ -58,7 +58,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 21,
-      "kept": 0
+      "kept": 21
     },
     {
       "venueId": "kingsbar",
@@ -90,7 +90,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 19,
-      "kept": 0
+      "kept": 19
     },
     {
       "venueId": "first",
@@ -106,7 +106,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 11,
-      "kept": 0
+      "kept": 11
     },
     {
       "venueId": "kanmachi63",
@@ -138,7 +138,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 25,
-      "kept": 0
+      "kept": 25
     },
     {
       "venueId": "barbarbar",
@@ -146,7 +146,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 24,
-      "kept": 0
+      "kept": 24
     },
     {
       "venueId": "barbarbar",
@@ -170,7 +170,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 46,
-      "kept": 0
+      "kept": 46
     },
     {
       "venueId": "billboard_tokyo",
@@ -186,7 +186,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 46,
-      "kept": 0
+      "kept": 46
     },
     {
       "venueId": "pitinn",
@@ -202,7 +202,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 28,
-      "kept": 0
+      "kept": 28
     },
     {
       "venueId": "jzbrat",
@@ -218,7 +218,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 18,
-      "kept": 0
+      "kept": 18
     },
     {
       "venueId": "alfie",
@@ -234,7 +234,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 21,
-      "kept": 0
+      "kept": 21
     },
     {
       "venueId": "naru",
@@ -242,7 +242,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 16,
-      "kept": 23
+      "kept": 16
     },
     {
       "venueId": "naru",
@@ -250,7 +250,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 23,
-      "kept": 0
+      "kept": 23
     },
     {
       "venueId": "sometime",
@@ -266,7 +266,7 @@
       "status": "ok",
       "reason": "取得済み",
       "count": 35,
-      "kept": 0
+      "kept": 35
     },
     {
       "venueId": "venus",
@@ -6381,9 +6381,9 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21714/detail/dtl_ev-21712_1_1790302316.jpg",
       "media": [],
       "source": "https://www.billboard-live.com/yokohama/show?event_id=ev-21714&date=2027-02-03",
-      "reservationUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21714&date=2027-02-03",
+      "reservationUrl": null,
       "detailUrl": "https://www.billboard-live.com/yokohama/show?event_id=ev-21714&date=2027-02-03",
-      "reservationStatus": "web"
+      "reservationStatus": "check"
     },
     {
       "venueId": "bluenote",
@@ -10825,7 +10825,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2026-12-31T17:16:51.929Z",
+  "updatedAt": "2027-01-01T01:55:25.515Z",
   "venues": [
     {
       "area": "near",
