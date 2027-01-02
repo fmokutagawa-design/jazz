@@ -111,16 +111,16 @@
     {
       "venueId": "kanmachi63",
       "month": "2027-01",
-      "status": "ok",
-      "reason": "取得済み",
-      "count": 21,
+      "status": "failed",
+      "reason": "取得失敗",
+      "count": 0,
       "kept": 21
     },
     {
       "venueId": "kanmachi63",
       "month": "2027-02",
-      "status": "empty",
-      "reason": "取得結果0件・公式有無未確認",
+      "status": "failed",
+      "reason": "取得失敗",
       "count": 0,
       "kept": 0
     },
@@ -10771,7 +10771,7 @@
       "reservationStatus": "web"
     }
   ],
-  "updatedAt": "2027-01-01T17:30:24.783Z",
+  "updatedAt": "2027-01-02T01:59:38.029Z",
   "venues": [
     {
       "area": "near",
